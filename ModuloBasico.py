@@ -4,9 +4,9 @@ import time
 import Mazinger
 
 # Añadir aquí las importaciones del armamento.
-import Planeador
-import PuñosFuera
-import FuegoPecho
+#import Planeador
+#import PuñosFuera
+#import FuegoPecho
 import RayosFotónicos
 
 # pygame setup
@@ -17,12 +17,12 @@ running = True
 maz=Mazinger.Mazinger(screen)
 
 # Incorporar aquí el armamento con pares de líneas como éstos.
-planeador= Planeador.Planeador()
-maz.incorpora(planeador)
-puños= PuñosFuera.PuñosFuera()
-maz.incorpora(puños)
-pecho= FuegoPecho.FuegoPecho()
-maz.incorpora(pecho)
+#planeador= Planeador.Planeador()
+#maz.incorpora(planeador)
+#puños= PuñosFuera.PuñosFuera()
+#maz.incorpora(puños)
+#pecho= FuegoPecho.FuegoPecho()
+#maz.incorpora(pecho)
 ojo= RayosFotónicos.RayosFotónicos()
 maz.incorpora(ojo)
 

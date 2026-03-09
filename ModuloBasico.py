@@ -7,7 +7,7 @@ import Mazinger
 #import Planeador
 #import PuñosFuera
 import FuegoPecho
-#import RayosFotónicos
+import RayosFotónicos
 
 # pygame setup
 pygame.init()
@@ -23,8 +23,8 @@ maz=Mazinger.Mazinger(screen)
 #maz.incorpora(puños)
 pecho= FuegoPecho.FuegoPecho()
 maz.incorpora(pecho)
-#ojo= RayosFotónicos.RayosFotónicos()
-#maz.incorpora(ojo)
+ojo= RayosFotónicos.RayosFotónicos()
+maz.incorpora(ojo)
 
 while running:
     for event in pygame.event.get():

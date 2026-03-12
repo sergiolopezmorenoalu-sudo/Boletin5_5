@@ -35,3 +35,5 @@ while running:
     maz.desactiva(screen)
     time.sleep(0.5)
     maz.sigArm()
+
+#Se ha añadido una linea
